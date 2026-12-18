@@ -6,6 +6,7 @@ I use AI-assisted software development to solve practical problems in small-busi
 
 | Project | What you can inspect or run |
 | --- | --- |
+| [The Lab](https://github.com/dabeeruhlaq12-cell/lab) | 72 interactive pages I designed and built with Claude: labs on how language models, chips and physics work, games, Indian-music instruments, generative worlds and product prototypes. Each is a self-contained static page. [Live gallery](https://dabeer-lab.vercel.app) |
 | [Jawabdeh](https://github.com/dabeeruhlaq12-cell/Jawabdeh) | A bilingual civic guide for 30 Indian cities. Source-linked data maps everyday problems to the responsible department, official complaint channels, and escalation steps. The static app builds with Python. [Live demo](https://jawabdeh.vercel.app/) |
 | [Frankl Upper Layers](https://github.com/dabeeruhlaq12-cell/frankl-upper-layers) | An AI-assisted research note on a restricted case of the union-closed sets conjecture. Read the proof, run the exact Python checks, or inspect the Lean statements and verification workflow. |
 | [Le Petit Orchestre](https://github.com/dabeeruhlaq12-cell/le-petit-orchestre) | A Claude theme plugin. The source shows SVG and CSS animation, reduced-motion handling, and the JavaScript and TypeScript integration. |
